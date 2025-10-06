@@ -1,0 +1,763 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+body {
+  font-family: sans-serif;
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+/* HEADER */
+
+#header {
+  padding: 20px 0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 46px;
+}
+
+.header-logo a {
+  color: black;
+  font-size: 15px;
+  transition: 0.8s;
+}
+
+.header-logo a:hover {
+  transform: scale(1.2);
+  color: #ff7f96;
+}
+
+.header-icons {
+  display: flex;
+  align-items: center;
+  gap: 19px;
+}
+
+.header-icons button {
+  background-color: #2f2f2f;
+  border-radius: 20px;
+  color: white;
+  padding: 8px 12px;
+  margin-left: 27px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.8s;
+}
+.header-icons button:hover {
+  background: none;
+  border-radius: 20px;
+  border: 1px solid black;
+  color: black;
+  padding: 8px 12px;
+  margin-left: 27px;
+  font-size: 13px;
+  cursor: pointer;
+  transform: scale(1.1);
+}
+
+/* HERO */
+
+#hero {
+  padding: 30px 0 300px;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-text h3 {
+  color: #82cbac;
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 13px;
+  letter-spacing: 0.48px;
+}
+
+.hero-text h1 {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 64px;
+  line-height: 64px;
+  letter-spacing: 0.48px;
+  margin: 18px 0;
+}
+
+.hero-text p {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 17px;
+  line-height: 26px;
+  letter-spacing: 0.48px;
+}
+
+.hero-img {
+  position: relative;
+  width: 580px;
+}
+
+.man {
+  position: relative;
+}
+
+.leo {
+  position: absolute;
+  top: 20px;
+  left: -40px;
+  display: flex;
+  gap: 5px;
+  width: 105px;
+  border-radius: 30px;
+  align-items: center;
+  background: #00000008;
+  background: #ffffffe6;
+  padding: 5px 8px;
+}
+
+.leo h3 {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 11px;
+  line-height: 11px;
+  letter-spacing: 0.48px;
+}
+
+.leo h3 span {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 9px;
+  line-height: 11px;
+  letter-spacing: 0.48px;
+}
+
+.woman {
+  /* position: relative; */
+  position: absolute;
+  top: 100px;
+  right: 0;
+}
+
+.mia {
+  position: absolute;
+  bottom: 22px;
+  left: -76px;
+  display: flex;
+  gap: 5px;
+  width: 159px;
+  border-radius: 30px;
+  align-items: center;
+  background: #00000008;
+  background: #ffffffe6;
+  padding: 5px 8px;
+}
+
+.mia h3 {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 16px;
+  letter-spacing: 0.48px;
+}
+
+.mia h3 span {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 11px;
+  line-height: 13px;
+  letter-spacing: 0.48px;
+}
+
+/* IMAGES */
+
+#images {
+  padding: 30px 0;
+  width: 100%;
+  overflow: hidden;
+}
+
+.images {
+  display: flex;
+  animation: scroll 10s linear infinite;
+  overflow-x: auto;
+  /* overflow: hidden; */
+}
+
+/* @keyframes scroll {
+  from {
+    transform: translateX(-10%);
+  }
+  to {
+    transform: translateX(10%);
+  }
+} */
+
+/* WEARE */
+
+#weAre {
+  padding: 50px 0;
+}
+
+.weAre-text h1 {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 64px;
+  line-height: 64px;
+  letter-spacing: 0.48px;
+  text-align: center;
+}
+
+.weAre-text p {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 17px;
+  line-height: 26px;
+  letter-spacing: 0.48px;
+  text-align: center;
+  margin: 25px 0;
+}
+
+.weAre-btn {
+  display: flex;
+  gap: 8px;
+  margin: 50px 0;
+}
+
+.weAre-btn button {
+  border-radius: 40px;
+  border: 1px solid black;
+  background: none;
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 22px;
+  line-height: 22px;
+  letter-spacing: 0.48px;
+  padding: 11px 67px;
+  cursor: pointer;
+}
+.weAre-btn button:focus {
+  border-radius: 40px;
+  border: 1px solid black;
+  background: black;
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 22px;
+  line-height: 22px;
+  letter-spacing: 0.48px;
+  padding: 11px 67px;
+  cursor: pointer;
+  color: white;
+}
+
+/* artist */
+
+.artist {
+  display: flex;
+  align-items: center;
+  padding: 50px 0;
+}
+
+.artist-text h4 {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 18px;
+  letter-spacing: 0.48px;
+  color: #ff7f96;
+  margin-top: 40px;
+}
+
+.artist-text h2 {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 35px;
+  line-height: 36px;
+  letter-spacing: 0.48px;
+  margin: 16px 0;
+}
+
+.artist-text p {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  line-height: 26px;
+  letter-spacing: 0.48px;
+  width: 477px;
+}
+
+/* ourwork */
+
+.ourWork {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 50px 0;
+}
+
+.ourWork h2 {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 35px;
+  line-height: 36px;
+  letter-spacing: 0.48px;
+  text-transform: uppercase;
+}
+
+.ourWork h1 {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 48px;
+  line-height: 48px;
+  letter-spacing: 0.48px;
+  margin: 2px 0 38px 0;
+}
+
+.ourWork p {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 26px;
+  letter-spacing: 0.48px;
+}
+
+.ourWork button {
+  font-family: Outfit;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 15px;
+  line-height: 16px;
+  letter-spacing: 0.48px;
+  text-align: center;
+  background: #000;
+  padding: 8px 24px;
+  color: white;
+  border: none;
+  margin: 32px 0 0 386px;
+  cursor: pointer;
+  transition: 0.8s;
+}
+
+.ourWork button:hover {
+  font-family: Outfit;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 15px;
+  line-height: 16px;
+  letter-spacing: 0.48px;
+  text-align: center;
+  background: none;
+  padding: 8px 24px;
+  color: black;
+  border: none;
+  margin: 32px 0 0 386px;
+  cursor: pointer;
+  border: 1px solid black;
+  transform: scale(1.2);
+}
+
+/* motion */
+
+.motion {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.motion-text {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.motion-text-block h5 {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 18px;
+  letter-spacing: 0.48px;
+  background: #82cbac;
+  width: 50px;
+  padding: 6px 15px;
+  border-radius: 24px;
+  color: white;
+}
+
+.motion-text-block h1 {
+  font-family: Outfit;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 35px;
+  line-height: 36px;
+  letter-spacing: 0.48px;
+  margin: 5px 0 13px 0;
+}
+
+.motion-text-block p {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 26px;
+  width: 431px;
+  letter-spacing: 0.48px;
+}
+
+/* PEOPLE */
+
+#people {
+  margin: 60px 0;
+  background: #82cbac;
+  padding: 30px 0 190px 0;
+  position: relative;
+}
+
+#people img {
+  position: absolute;
+  top: -60px;
+  width: 100%;
+}
+
+.people h1 {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 64px;
+  line-height: 64px;
+  letter-spacing: 0.48px;
+  margin: 55px 0 33px 0;
+}
+
+.people p {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  line-height: 26px;
+  letter-spacing: 0.48px;
+}
+
+/* BROWSE */
+
+.browse {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.browse h1 {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 64px;
+  line-height: 64px;
+  letter-spacing: 0.48px;
+  text-align: center;
+  margin: 101px 0 56px 0;
+}
+
+.browse-blocks {
+  display: flex;
+  gap: 40px;
+}
+
+.browse-block h2 {
+  font-family: Outfit;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 26px;
+  line-height: 26px;
+  letter-spacing: 0.48px;
+  margin: 20px 0 0 40px;
+}
+
+.brbtn {
+  font-family: Outfit;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 14px;
+  line-height: 16px;
+  letter-spacing: 0.48px;
+  text-align: center;
+  background: #000;
+  padding: 12px 26px;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.8s;
+}
+
+.brbtn:hover {
+  font-family: Outfit;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 14px;
+  line-height: 16px;
+  letter-spacing: 0.48px;
+  text-align: center;
+  background: none;
+  padding: 12px 26px;
+  color: black;
+  border: 1px solid black;
+  cursor: pointer;
+  transform: scale(1.2);
+}
+
+/* NFT */
+
+#nft {
+  margin: 40px 0;
+}
+
+.nft {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.nft h1 {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 64px;
+  line-height: 64px;
+  letter-spacing: 0.48px;
+  text-align: center;
+}
+
+.nft-blocks {
+  display: flex;
+  gap: 50px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.nft-block-text {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 12px;
+}
+
+.nft-block-text h6 {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 18px;
+  letter-spacing: 0.48px;
+}
+
+.nft-block-text h6 span {
+  font-family: Outfit;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 17px;
+  line-height: 18px;
+  letter-spacing: 0.48px;
+}
+
+.eye {
+  width: 38px;
+  height: 38px;
+  font-size: 24px;
+  background: #e3f2fcb6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.lock {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ff7f96;
+  border-radius: 50%;
+}
+
+/* FAQ */
+
+.faq h1 {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 64px;
+  line-height: 64px;
+  letter-spacing: 0.48px;
+  text-transform: uppercase;
+  margin: 120px 0 80px 0;
+}
+
+.faq-text {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  margin-left: 30px;
+}
+
+.faq-text h5 {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 22px;
+  line-height: 24px;
+  letter-spacing: 0.48px;
+}
+
+/* FOOTER */
+
+#footer {
+  margin: 190px 0 50px 0;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-logo img {
+  width: 138px;
+}
+
+.footer-logo h3 {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  line-height: 20px;
+  letter-spacing: 0.48px;
+  margin: 45px 0 19px;
+}
+
+.footer-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-nav h2 {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  line-height: 20px;
+  letter-spacing: 0.48px;
+  margin-bottom: 10px;
+}
+
+.footer-nav h3 {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 15px;
+  line-height: 16px;
+  letter-spacing: 0.48px;
+}
+
+.footer-sign h1 {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 35px;
+  line-height: 28.8px;
+  letter-spacing: 0.48px;
+}
+
+.footer-sign p {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 26px;
+  letter-spacing: 0.48px;
+  margin: 16px 0;
+}
+
+.footer-sign input {
+  width: 327px;
+  border-radius: 24px;
+  border: none;
+  padding: 12px 24px;
+  background: #dadada;
+  outline: none;
+}
+
+.footer-sign button {
+  font-family: Outfit;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 14px;
+  line-height: 16px;
+  letter-spacing: 0.48px;
+  color: white;
+  background: #000;
+  padding: 10px;
+  border: none;
+  border-radius: 24px;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 118px;
+}
+
+.footer-bottom h5 {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 15px;
+  line-height: 16px;
+  letter-spacing: 0.48px;
+}
+
+.footer-bottom h6 {
+  font-family: Outfit;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  line-height: 16px;
+  letter-spacing: 0.48px;
+}
